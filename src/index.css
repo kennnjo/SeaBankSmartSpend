@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-seabank-orange: #ee4d2d;
+  --color-seabank-orange-alt: #ff5722;
+  --color-seabank-grad-start: #e64a19;
+  --color-seabank-grad-end: #ff7043;
+  --color-seabank-peach-soft: #fff0eb;
+  --color-seabank-peach-light: #ffe4d9;
+  --color-seabank-bg: #f5f6f8;
+  --color-seabank-charcoal: #222222;
+  --color-seabank-gray: #757575;
+  --color-seabank-green: #00b14f;
+  --color-seabank-green-dark: #2e7d32;
+  --color-seabank-error: #dc2626;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #222222;
+    background-color: #e9ecef;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #f5f6f8;
+    color: #222222;
+    overflow-x: hidden;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
